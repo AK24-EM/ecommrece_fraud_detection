@@ -1,0 +1,17 @@
+python-dotenv
+pandas
+numpy 
+scikit-learn
+pymongo
+certifi
+pymongo[srv]
+dotenv
+dill
+pyaml
+mlflow
+fastapi
+uvicorn
+xgboost
+starlette
+dagshub
+-e .

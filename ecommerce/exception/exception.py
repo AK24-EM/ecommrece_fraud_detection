@@ -8,7 +8,7 @@ def error_message_details(errors , error_detail):
     error_message = "Error occured in file {0} at line {1} : {2}".format(file_name , line_no , str(errors))
     return error_message
 
-class CreditException(Exception):
+class EcommerceFraudException(Exception):
     def __init__(self , error_message, error_detail):
         super().__init__(error_message)
         self.error_message = error_message_details(error_message , error_detail)

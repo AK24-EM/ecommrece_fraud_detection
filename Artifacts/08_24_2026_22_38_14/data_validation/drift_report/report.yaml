@@ -1,0 +1,119 @@
+avs_match:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+billing_country:
+  chi2_statistic: 9.689123035295092
+  dof: 9
+  is_found: false
+  p_value: 0.37623363255218145
+  threshold: 0.05
+billing_shipping_name_mismatch:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+country_mismatch:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+customer_account_age_days:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+customer_id:
+  chi2_statistic: 8211.763626998003
+  dof: 7984
+  is_found: true
+  p_value: 0.03665978456074291
+  threshold: 0.05
+cvv_match:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+device_type:
+  chi2_statistic: 2.549508332373609
+  dof: 4
+  is_found: false
+  p_value: 0.6357930393402552
+  threshold: 0.05
+email_domain_risk:
+  chi2_statistic: 1.1543558914198342
+  dof: 2
+  is_found: false
+  p_value: 0.5614806617641399
+  threshold: 0.05
+historical_txn_count:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+hour_of_day:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+ip_billing_mismatch:
+  is_found: true
+  pvalue: .nan
+  statistical_distance: .nan
+  threshold: 0.05
+is_fraud:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+is_new_account:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+is_new_device:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+order_value_usd:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05
+payment_method:
+  chi2_statistic: 2.112813542309313
+  dof: 4
+  is_found: false
+  p_value: 0.7150186896648829
+  threshold: 0.05
+product_category:
+  chi2_statistic: 6.777883202282788
+  dof: 9
+  is_found: false
+  p_value: 0.6602323627962483
+  threshold: 0.05
+shipping_country:
+  chi2_statistic: 8.389031835420738
+  dof: 9
+  is_found: false
+  p_value: 0.4954656597235474
+  threshold: 0.05
+transaction_id:
+  chi2_statistic: 50000.0
+  dof: 49999
+  is_found: false
+  p_value: 0.49789738727545746
+  threshold: 0.05
+transaction_timestamp:
+  chi2_statistic: 49984.375
+  dof: 49974
+  is_found: false
+  p_value: 0.4860703339808184
+  threshold: 0.05
+txns_last_24h:
+  is_found: false
+  pvalue: 1.0
+  statistical_distance: 0.0
+  threshold: 0.05

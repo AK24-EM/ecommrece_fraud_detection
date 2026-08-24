@@ -50,8 +50,7 @@ DATA_TRANSFORMATION_IMPUTER_PARAMS: dict = {
     "n_neighbors": 3,
     "weights": "uniform",
 }
-# Fraud is a severe minority class (~1.7%), so the transformation stage also
-# carries the resampling config used before/at model training time.
+
 DATA_TRANSFORMATION_TRAIN_FILE_PATH: str = "train.npy"
 DATA_TRANSFORMATION_TEST_FILE_PATH: str = "test.npy"
 
@@ -62,8 +61,7 @@ Model Trainer related constant start with MODEL_TRAINER VAR NAME
 MODEL_TRAINER_DIR_NAME: str = "model_trainer"
 MODEL_TRAINER_TRAINED_MODEL_DIR: str = "trained_model"
 MODEL_TRAINER_TRAINED_MODEL_NAME: str = "model.pkl"
-# Fraud detection is judged on PR-AUC / recall at a fixed precision, not raw
-# accuracy, since the positive class is ~1.7% of transactions.
+
 MODEL_TRAINER_EXPECTED_SCORE: float = 0.6
 MODEL_TRAINER_OVER_FIITTING_UNDER_FIITTING_THRESHOLD: float = 0.05
 

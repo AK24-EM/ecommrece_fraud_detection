@@ -1,0 +1,49 @@
+columns:
+  - transaction_id: object
+  - customer_id: object
+  - transaction_timestamp: object
+  - order_value_usd: float64
+  - product_category: object
+  - payment_method: object
+  - device_type: object
+  - is_new_device: int64
+  - billing_country: object
+  - shipping_country: object
+  - country_mismatch: int64
+  - ip_billing_mismatch: float64
+  - customer_account_age_days: int64
+  - is_new_account: int64
+  - historical_txn_count: int64
+  - txns_last_24h: int64
+  - email_domain_risk: object
+  - billing_shipping_name_mismatch: int64
+  - cvv_match: int64
+  - avs_match: int64
+  - hour_of_day: int64
+  - is_fraud: int64
+
+numerical_columns:
+  - order_value_usd
+  - is_new_device
+  - country_mismatch
+  - ip_billing_mismatch
+  - customer_account_age_days
+  - is_new_account
+  - historical_txn_count
+  - txns_last_24h
+  - billing_shipping_name_mismatch
+  - cvv_match
+  - avs_match
+  - hour_of_day
+  - is_fraud
+
+categorical_columns:
+  - transaction_id
+  - customer_id
+  - transaction_timestamp
+  - product_category
+  - payment_method
+  - device_type
+  - billing_country
+  - shipping_country
+  - email_domain_risk

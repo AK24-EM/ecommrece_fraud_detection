@@ -5,9 +5,10 @@ from ecommerce.logging.loggers import logging
 
 from ecommerce.components.data_ingestion import DataIngestion
 from ecommerce.components.data_validation import DataValidation
+from ecommerce.components.data_transformation import DataTransformation
 
-from ecommerce.entity.artifacts_config import DataIngestionArtifacts , DataValidationArtifacts
-from ecommerce.entity.config_entity import TrainingPipelineConfig , DataIngestionConfig , DataValidationConfig
+from ecommerce.entity.artifacts_config import  DataValidationArtifacts , DataTransformationArtifact
+from ecommerce.entity.config_entity import TrainingPipelineConfig , DataIngestionConfig , DataValidationConfig , DataTransformationConfig
 
 
 if __name__ == "__main__":
@@ -24,6 +25,12 @@ if __name__ == "__main__":
         data_validation_artifacts = data_validation.initiate_data_validation()
         logging.info("Data Validaton initiate")
         print(data_validation_artifacts)
+
+        data_transformation_config = DataTransformationConfig(training_pipeline_config)
+        data_transformation = DataTransformation(data_validation_artifacts , data_transformation_config)
+        data_transformation_artifacts = data_transformation.inititate_data_transformation()
+        logging.info("Data Transformation initiate")
+        print(data_transformation_artifacts)    
     except Exception as e:
         raise EcommerceFraudException(e, sys)
 

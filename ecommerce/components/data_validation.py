@@ -53,7 +53,7 @@ class DataValidation:
             for cols in numerical_columns:
                 if cols in base_df.columns and cols in current_df.columns:
                     d1 = base_df[cols]
-                    d2 = base_df[cols]
+                    d2 = current_df[cols]
                     is_sample = ks_2samp(d1 , d2)
                     if threshold < is_sample.pvalue:
                         is_found = False
